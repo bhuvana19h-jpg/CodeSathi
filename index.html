@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeSathi | Your Personal C Learning Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="logo">Code<span>Sathi.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#workspace">Code Analyzer</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#workspace" class="nav-button">Start Learning</a>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">YOUR PERSONAL C PROGRAMMING ASSISTANT</p>
+
+            <h1>
+                Don't just fix the error.<br>
+                <span>Understand it.</span>
+            </h1>
+
+            <p class="hero-description">
+                Learning C programming doesn't have to be confusing.
+                Write your code, understand your mistakes and improve
+                your programming skills with CodeSathi.
+            </p>
+
+            <a href="#workspace" class="primary-button">
+                Start Coding →
+            </a>
+
+        </div>
+
+        <div class="hero-card">
+            <div class="card-top">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <p>CodeSathi Assistant</p>
+            </div>
+
+            <div class="code-preview">
+                <p><span>01</span> #include &lt;stdio.h&gt;</p>
+                <p><span>02</span> int main() {</p>
+                <p><span>03</span> &nbsp;&nbsp;printf("Hello World")</p>
+                <p class="error-line"><span>04</span> &nbsp;&nbsp;// Missing semicolon</p>
+                <p><span>05</span> &nbsp;&nbsp;return 0;</p>
+                <p><span>06</span> }</p>
+            </div>
+
+            <div class="preview-message">
+                <span>⚠</span>
+                <div>
+                    <strong>Learning opportunity detected!</strong>
+                    <p>Let's understand this mistake together.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- WORKSPACE SECTION -->
+    <section class="workspace-section" id="workspace">
+
+        <div class="section-heading">
+            <p class="tagline">LEARN BY DOING</p>
+            <h2>Your Coding Workspace</h2>
+            <p>Paste your C program below and let CodeSathi guide you.</p>
+        </div>
+
+        <div class="workspace">
+
+            <!-- CODE EDITOR -->
+            <div class="editor-panel">
+
+                <div class="panel-header">
+                    <h3>💻 C Code Editor</h3>
+                    <span class="language-label">C Language</span>
+                </div>
+
+                <textarea
+                    id="codeInput"
+                    spellcheck="false"
+                    placeholder="Write or paste your C program here...
+
+#include <stdio.h>
+
+int main() {
+    printf(&quot;Hello World&quot;);
+    return 0;
+}"></textarea>
+
+                <div class="editor-footer">
+                    <span>CodeSathi Learning Environment</span>
+                    <button id="analyzeBtn">Analyze My Code →</button>
+                </div>
+
+                <p id="statusMessage" aria-live="polite"></p>
+
+            </div>
+
+
+            <!-- ANALYSIS PANEL -->
+            <div class="result-panel">
+
+                <div class="panel-header">
+                    <h3>🧠 Learning Assistant</h3>
+                    <span id="resultStatus">Waiting for code</span>
+                </div>
+
+                <div id="errorList" class="error-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">✦</div>
+                        <h3>Your learning journey starts here</h3>
+                        <p>Your code analysis and explanations will appear here.</p>
+                    </div>
+                </div>
+
+                <div class="suggestion-box">
+                    <h4>💡 What can you learn?</h4>
+                    <p id="suggestionText">
+                        CodeSathi will help you understand errors instead
+                        of simply showing you what went wrong.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CORRECTION PANEL -->
+        <div class="correction-panel">
+
+            <div class="panel-header">
+                <h3>✨ Suggested Correction</h3>
+            </div>
+
+            <pre id="correctedCode">// Your corrected code will appear here.</pre>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section" id="features">
+
+        <div class="section-heading">
+            <p class="tagline">MORE THAN AN ERROR DETECTOR</p>
+            <h2>Learn. Understand. Improve.</h2>
+            <p>Features designed especially for beginner programmers.</p>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Smart Error Detection</h3>
+                <p>Identify common C programming mistakes and understand where they occur.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Three-Level Explanation</h3>
+                <p>Understand programming errors through beginner, intermediate and technical explanations.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🛠️</div>
+                <h3>Quick Fix & Teach Me</h3>
+                <p>Get a suggested correction or learn why the mistake happened.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Practice & Improve</h3>
+                <p>Use your mistakes as opportunities to strengthen your programming knowledge.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <p class="tagline">OUR PURPOSE</p>
+
+        <h2>Programming is not about avoiding mistakes.</h2>
+
+        <p>
+            It's about learning from them. CodeSathi aims to make
+            C programming easier by transforming common coding errors
+            into meaningful learning experiences.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="logo">Code<span>Sathi.</span></div>
+        <p>Built for learners, by learners.</p>
+        <p class="copyright">© 2026 CodeSathi. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
